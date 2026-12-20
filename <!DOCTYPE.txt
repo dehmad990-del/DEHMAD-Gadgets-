@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEHMAD Gadgets | More than imagination</title>
+<meta name="description" content="DEHMAD Gadgets sells all electrical gadgets in Ojoo, Ibadan. Power banks, lamps, earbuds, smart watches, home appliances and more. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFDF7;
+  --ink:#1B2A41;
+  --muted:#4A5A70;
+  --blue:#1566D6;
+  --blue-soft:#E6F1FF;
+  --yellow:#FFC93C;
+  --yellow-soft:#FFF3CC;
+  --line:#E4E8EF;
+  --white:#FFFFFF;
+  --head:'Poppins',system-ui,sans-serif;
+  --body:'Nunito',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.15;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--head);font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px;border:2px solid transparent;cursor:pointer;min-height:46px;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(27,42,65,.12)}
+.btn-yellow{background:var(--yellow);color:var(--ink)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-line{background:var(--white);border-color:var(--ink);color:var(--ink)}
+
+header{position:sticky;top:0;z-index:20;background:rgba(255,253,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{width:42px;height:42px;border-radius:12px;background:var(--yellow);display:grid;place-items:center}
+.logo b{font-family:var(--head);font-size:20px;font-weight:800;display:block;line-height:1.1}
+.logo small{font-size:12px;color:var(--muted);display:block}
+nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+nav a.link{padding:10px 12px;font-weight:700;font-size:15px;border-radius:10px}
+nav a.link:hover{background:var(--blue-soft)}
+
+.hero{padding:48px 0 56px}
+.hero-grid{display:flex;flex-wrap:wrap;gap:36px;align-items:center}
+.hero-text{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.pill{align-self:flex-start;background:var(--yellow-soft);color:var(--ink);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800}
+.hero h1 span{color:var(--blue)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{flex:1 1 340px;min-width:0}
+.art{background:var(--blue-soft);border-radius:28px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.art div{background:var(--white);border-radius:18px;padding:18px 14px;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:700;font-size:14px;text-align:center}
+.art div:nth-child(1){background:var(--yellow-soft)}
+.art div:nth-child(4){background:var(--yellow-soft)}
+.art svg{color:var(--blue)}
+
+section{padding:56px 0}
+.sec-head{display:flex;flex-direction:column;gap:8px;margin-bottom:26px}
+.sec-head h2{font-size:clamp(28px,4vw,38px);font-weight:800}
+.sec-head p{color:var(--muted);max-width:600px}
+
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{font-family:var(--head);font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;border:2px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.grid{display:flex;flex-wrap:wrap;gap:20px}
+.card{flex:1 1 260px;min-width:0;max-width:100%;background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.thumb{height:130px;display:grid;place-items:center;color:var(--blue)}
+.t-power{background:var(--yellow-soft)}
+.t-phone{background:var(--blue-soft)}
+.t-home{background:#EAF7EE;color:#1F7A45}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body .btn{margin-top:auto}
+.tag{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.4px}
+.card h3{font-size:19px;font-weight:700}
+.card p{font-size:15px;color:var(--muted);margin-bottom:10px}
+
+.why{background:var(--blue-soft)}
+.cols{display:flex;flex-wrap:wrap;gap:20px}
+.box{flex:1 1 260px;min-width:0;background:var(--white);border-radius:20px;padding:24px}
+.box h3{font-size:20px;font-weight:700;margin-bottom:6px}
+.box p{color:var(--muted);font-size:16px}
+.num{font-family:var(--head);font-weight:800;font-size:38px;color:var(--blue);line-height:1;margin-bottom:8px}
+
+.help{background:var(--yellow)}
+.help .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.help h2{font-size:clamp(26px,4vw,34px);font-weight:800}
+.help p{margin-top:6px}
+
+.contact-grid{display:flex;flex-wrap:wrap;gap:20px}
+.contact-grid .box{flex:1 1 300px}
+.row{display:flex;flex-direction:column;gap:12px;font-size:16px}
+.row a{font-weight:700;color:var(--blue);word-break:break-word}
+.row a:hover{text-decoration:underline}
+.lbl{display:block;font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+
+footer{background:var(--ink);color:#DCE3EE;padding:26px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer b{font-family:var(--head);color:#fff}
+
+.float{position:fixed;right:16px;bottom:16px;z-index:30;background:#1FA855;color:#fff;font-family:var(--head);font-weight:700;font-size:15px;padding:14px 20px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.2);display:flex;align-items:center;gap:8px;min-height:48px}
+.float:hover{filter:brightness(.95)}
+
+@media (max-width:560px){
+  .hero{padding-top:28px}
+  nav a.link{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 2 5 13.2h5.6L9.5 22 19 10.3h-5.7z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 2v14h8V4H8zm4 15.2a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 11.5h3V20h5.5v-5.5h3V20H19v-8.5h3z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="DEHMAD Gadgets home">
+      <span class="logo-mark"><svg width="24" height="24" aria-hidden="true" style="color:#1B2A41"><use href="#i-bolt"/></svg></span>
+      <span><b>DEHMAD Gadgets</b><small>More than imagination</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="link" href="#shop">Shop</a>
+      <a class="link" href="#how">How to order</a>
+      <a class="link" href="#contact">Contact</a>
+      <a class="btn btn-blue" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20make%20an%20enquiry" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="pill">Ojoo, Ibadan · All electrical gadgets</span>
+      <h1>More than <span>imagination.</span></h1>
+      <p class="lead">From power banks and lamps to earbuds, smart watches and home appliances. Tell us what you need on WhatsApp and we will help you get it.</p>
+      <div class="cta">
+        <a class="btn btn-yellow" href="#shop">See our gadgets</a>
+        <a class="btn btn-line" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20make%20an%20enquiry" target="_blank" rel="noopener">Message us now</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art">
+        <div><svg width="44" height="44"><use href="#i-bolt"/></svg>Power and light</div>
+        <div><svg width="44" height="44"><use href="#i-phone"/></svg>Phones and audio</div>
+        <div><svg width="44" height="44"><use href="#i-home"/></svg>Home appliances</div>
+        <div><svg width="44" height="44"><use href="#i-wa"/></svg>Order on WhatsApp</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What we sell</h2>
+      <p>Tap a category, then message us on WhatsApp for today's price and availability.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter gadgets">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-filter="power" aria-pressed="false">Power and light</button>
+      <button class="chip" type="button" data-filter="phone" aria-pressed="false">Phones and audio</button>
+      <button class="chip" type="button" data-filter="home" aria-pressed="false">Home appliances</button>
+    </div>
+    <div class="grid" id="grid">
+<article class="card" data-cat="power"><div class="thumb t-power"><svg width="56" height="56" aria-hidden="true"><use href="#i-bolt"/></svg></div><div class="card-body"><span class="tag">Power and light</span><h3>Power banks</h3><p>Keep your phone alive through the blackout. Different sizes available.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Power%20banks" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="power"><div class="thumb t-power"><svg width="56" height="56" aria-hidden="true"><use href="#i-bolt"/></svg></div><div class="card-body"><span class="tag">Power and light</span><h3>Rechargeable lamps and bulbs</h3><p>Bright light when power goes. Charge it when power returns.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Rechargeable%20lamps%20and%20bulbs" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="power"><div class="thumb t-power"><svg width="56" height="56" aria-hidden="true"><use href="#i-bolt"/></svg></div><div class="card-body"><span class="tag">Power and light</span><h3>Surge-protected extensions</h3><p>Protect your TV, laptop and phones from sudden voltage jumps.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Surge-protected%20extensions" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="power"><div class="thumb t-power"><svg width="56" height="56" aria-hidden="true"><use href="#i-bolt"/></svg></div><div class="card-body"><span class="tag">Power and light</span><h3>Rechargeable fans</h3><p>Stay cool in the heat, even with no light.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Rechargeable%20fans" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="phone"><div class="thumb t-phone"><svg width="56" height="56" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="card-body"><span class="tag">Phones and audio</span><h3>Chargers and cables</h3><p>Fast wall chargers and strong cables for all phone types.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Chargers%20and%20cables" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="phone"><div class="thumb t-phone"><svg width="56" height="56" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="card-body"><span class="tag">Phones and audio</span><h3>Earbuds</h3><p>Wireless earbuds for calls, music and videos.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Earbuds" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="phone"><div class="thumb t-phone"><svg width="56" height="56" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="card-body"><span class="tag">Phones and audio</span><h3>Headphones</h3><p>Comfortable headphones with clear sound.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Headphones" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="phone"><div class="thumb t-phone"><svg width="56" height="56" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="card-body"><span class="tag">Phones and audio</span><h3>Bluetooth speakers</h3><p>Take your music anywhere, at home or outside.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Bluetooth%20speakers" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="phone"><div class="thumb t-phone"><svg width="56" height="56" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="card-body"><span class="tag">Phones and audio</span><h3>Smart watches</h3><p>Calls, messages and fitness tracking on your wrist.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Smart%20watches" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="home"><div class="thumb t-home"><svg width="56" height="56" aria-hidden="true"><use href="#i-home"/></svg></div><div class="card-body"><span class="tag">Home appliances</span><h3>Blenders</h3><p>Smoothies, soups and pepper in seconds.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Blenders" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="home"><div class="thumb t-home"><svg width="56" height="56" aria-hidden="true"><use href="#i-home"/></svg></div><div class="card-body"><span class="tag">Home appliances</span><h3>Electric kettles</h3><p>Boil water fast for tea, noodles and more.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Electric%20kettles" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+<article class="card" data-cat="home"><div class="thumb t-home"><svg width="56" height="56" aria-hidden="true"><use href="#i-home"/></svg></div><div class="card-body"><span class="tag">Home appliances</span><h3>Irons and other home appliances</h3><p>Ask us for what you need. We will find it.</p><a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20order%3A%20Irons%20and%20other%20home%20appliances" target="_blank" rel="noopener">Ask price on WhatsApp</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head"><h2>Why buy from DEHMAD</h2></div>
+    <div class="cols">
+      <div class="box"><h3>All gadgets, one place</h3><p>Looking for something not listed? Ask us. We sell all electrical gadgets.</p></div>
+      <div class="box"><h3>Ask before you buy</h3><p>Send us a message, ask questions and get advice on the right gadget for your budget.</p></div>
+      <div class="box"><h3>A real shop in Ibadan</h3><p>Find us at Ajobo, off Arulogun Road, Ojoo. Call or chat before you come.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head"><h2>How to order</h2></div>
+    <div class="cols">
+      <div class="box"><div class="num">1</div><h3>Pick a gadget</h3><p>Choose from the list above, or tell us what you want.</p></div>
+      <div class="box"><div class="num">2</div><h3>Message us</h3><p>Tap the WhatsApp button. We reply with price, availability and delivery options.</p></div>
+      <div class="box"><div class="num">3</div><h3>Get your gadget</h3><p>Agree the details with us, then receive your item.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="help">
+  <div class="wrap" style="padding-top:36px;padding-bottom:36px">
+    <div>
+      <h2>Not sure what to buy?</h2>
+      <p>Tell us your budget and what you need it for. We will suggest the best option.</p>
+    </div>
+    <a class="btn btn-blue" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20please%20help%20me%20choose%20a%20gadget" target="_blank" rel="noopener">Ask for advice</a>
+  </div>
+</div>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><h2>Contact DEHMAD Gadgets</h2><p>Call, chat or visit us.</p></div>
+    <div class="contact-grid">
+      <div class="box row">
+        <div><span class="lbl">Phone and WhatsApp</span><a href="tel:+2348163315864">0816 331 5864</a></div>
+        <div><span class="lbl">Second number</span><a href="tel:+2347065370132">0706 537 0132</a></div>
+        <div><span class="lbl">Email</span><a href="mailto:Dehmad990@gmail.com">Dehmad990@gmail.com</a></div>
+        <div class="socials">
+          <a class="btn btn-yellow" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20make%20an%20enquiry" target="_blank" rel="noopener">WhatsApp 1</a>
+          <a class="btn btn-line" href="https://wa.me/2347065370132?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20make%20an%20enquiry" target="_blank" rel="noopener">WhatsApp 2</a>
+        </div>
+      </div>
+      <div class="box row">
+        <div><span class="lbl">Shop address</span>No 51 Itesiwaju Estate, Ajobo, off Arulogun Road, Ojoo, Ibadan, Nigeria</div>
+        <div><span class="lbl">Follow us</span></div>
+        <div class="socials">
+          <a class="btn btn-line" href="https://www.tiktok.com/@DEHMAD" target="_blank" rel="noopener">TikTok: DEHMAD</a>
+          <a class="btn btn-line" href="https://www.youtube.com/@DEHMAD-c8h" target="_blank" rel="noopener">YouTube: DEHMAD-c8h</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>DEHMAD Gadgets</b> · More than imagination</div>
+    <div>Ojoo, Ibadan, Nigeria</div>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/2348163315864?text=Hello%20DEHMAD%20Gadgets%2C%20I%20want%20to%20make%20an%20enquiry" target="_blank" rel="noopener" aria-label="Chat with DEHMAD Gadgets on WhatsApp">
+  <svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg>Chat with us
+</a>
+
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.card');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      cards.forEach(function (card) {
+        card.hidden = !(f === 'all' || card.getAttribute('data-cat') === f);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
